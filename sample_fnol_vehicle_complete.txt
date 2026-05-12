@@ -1,0 +1,50 @@
+AUTOMOBILE / FIRST NOTICE OF LOSS (FNOL) — SUPPLEMENTARY NARRATIVE
+(Form reference: ACORD-style Automobile Loss Notice — narrative attachment)
+
+================================================================================
+POLICY INFORMATION
+================================================================================
+POLICY NUMBER:          AU-7783924-MV
+POLICYHOLDER NAME:      Elena V. Okonkwo
+EFFECTIVE DATES:        January 1, 2026 through January 1, 2027 (12:01 a.m. local time)
+
+================================================================================
+INCIDENT INFORMATION
+================================================================================
+DATE OF LOSS (MM/DD/YYYY):   05/02/2026
+TIME OF LOSS:                6:18 PM
+LOCATION OF LOSS:            Northbound on Riverside Drive at the merge with I-71,
+                             Cincinnati, OH 45202 (GPS pinned near mile marker 4)
+DESCRIPTION OF ACCIDENT:
+The insured was traveling northbound in moderate traffic when traffic slowed suddenly.
+Another vehicle failed to stop in time and struck the rear of the insured sedan at low
+to moderate speed. No airbags deployed. Both drivers exchanged information at the scene.
+Weather was clear; road surface dry. No passengers reported injury at the scene.
+
+================================================================================
+INVOLVED PARTIES
+================================================================================
+PRIMARY CLAIMANT / INSURED:   Elena V. Okonkwo (same as policyholder)
+THIRD PARTIES:                Priya N. Desai, driver/owner of a 2018 Toyota Camry,
+                              plate OH ABC1234 (front bumper contact with insured rear)
+CONTACT DETAILS (insured):    Phone (cell): 513-555-0144
+                              Email: elena.okonkwo@example.com
+                              Mailing: 210 Elm Street, Apt 9B, Cincinnati, OH 45202
+
+================================================================================
+ASSET / VEHICLE DETAILS
+================================================================================
+ASSET TYPE:               Automobile — insured private passenger vehicle
+ASSET ID (VIN):          2HGFC2F59KH501992
+ESTIMATED DAMAGE:        $18,750 (body shop preliminary written estimate attached verbally summarized)
+
+================================================================================
+CLAIM CLASSIFICATION & ATTACHMENTS
+================================================================================
+CLAIM TYPE:               property (automobile collision — property damage only)
+ATTACHMENTS:              Photos of rear bumper/trunk area; shop preliminary estimate PDF;
+                          exchange-of-information notes; no ambulance or EMS called.
+INITIAL ESTIMATE:         $18,750 (matches preliminary written estimate)
+
+================================================================================
+End of narrative
